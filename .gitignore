@@ -1,0 +1,8 @@
+# build output
+*.exe
+*.o
+*.class
+cpp/inventory
+
+# data created when you run the program
+inventory.csv
